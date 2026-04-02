@@ -1,0 +1,8 @@
+# compiled files
+*.o
+*.so
+*.a
+*.exe
+
+#directories
+*/

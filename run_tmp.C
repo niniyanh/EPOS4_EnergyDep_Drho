@@ -1,0 +1,46 @@
+#include "RhoDis.C"
+void run_tmp() {
+std::vector<std::string> files;
+std::vector<int> fileIDs;
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_1.root");
+fileIDs.push_back(1);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_2.root");
+fileIDs.push_back(2);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_3.root");
+fileIDs.push_back(3);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_4.root");
+fileIDs.push_back(4);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_5.root");
+fileIDs.push_back(5);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_6.root");
+fileIDs.push_back(6);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_7.root");
+fileIDs.push_back(7);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_8.root");
+fileIDs.push_back(8);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_9.root");
+fileIDs.push_back(9);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_10.root");
+fileIDs.push_back(10);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_11.root");
+fileIDs.push_back(11);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_12.root");
+fileIDs.push_back(12);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_13.root");
+fileIDs.push_back(13);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_14.root");
+fileIDs.push_back(14);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_15.root");
+fileIDs.push_back(15);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_16.root");
+fileIDs.push_back(16);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_17.root");
+fileIDs.push_back(17);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_18.root");
+fileIDs.push_back(18);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_19.root");
+fileIDs.push_back(19);
+files.push_back("/project/femtoscopy/data/EPOS4_AuAu_minbias/x3ff/7.7GeV/output/z-prueba_EOS2_20.root");
+fileIDs.push_back(20);
+RhoDis(files, fileIDs, 7.7, 35);
+}
