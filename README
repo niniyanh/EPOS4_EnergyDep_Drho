@@ -1,0 +1,6 @@
+#This is the analysis of EPOS4 data, energy depedent PLB work.
+#Measurement of 3D D_rho: RhoDis.C
+make clean
+make all 
+./job_sub_Rho_Nevts_Target.sh  #submit jobs to atlas
+out_histos  # generated D_rho histograms
